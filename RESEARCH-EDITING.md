@@ -1,27 +1,16 @@
-# Editing the research story
+# Editing research stories
 
-The homepage's research card opens `research.html`. Its appearance and interactions are in `research.css` and `research.js`.
+The public site serves static HTML. Each homepage card in `profile.js` under `interests` links to a story. When changing a card, update the version on the `profile.js` script in `index.html` so readers receive the new copy.
 
-## Add your second study
+- Edit the food waste story in `research.html` and the master's story in `fluoroquinolone-research.html`.
+- Keep chapter IDs stable for existing links. Update the navigation, status, paper reference, sidebar and homepage card together when a study is published.
+- Shared navigation and theme behavior live in `research.js`. Layout and colors live in `research.css` and `monochrome.css`. The old interactive material in `research-content.js` is archived and is not loaded by either page.
 
-Edit the `studyTwo` object in `research-content.js`:
+## Food waste hydrolysate for microalgae cultivation
 
-- `status`: publication status, such as `Not yet published` or `Published · 2027`.
-- `title` and `intro`: the study's title and the story connecting it to Study 01.
-- `question`, `approach`, `finding`, and `nextQuestion`: the four narrative fields.
-- `doi`: enter just the DOI, such as `10.1234/example`, after a DOI is available. The page creates the link automatically. Leave it empty while unpublished.
-- `note`: a disclosure or status note appropriate to what you choose to share.
+- Chapter 02 (`#first-study`) covers [Study 01](https://doi.org/10.1016/j.cej.2025.172420), the starch model and extracellular hydrolysis. GH15 is a candidate mechanism.
+- Chapter 03 cites an independent study on formic acid. It is separate from Zhuo Li's two papers.
+- Chapter 04 (`#second-study`) covers [Study 02](https://doi.org/10.1016/j.biortech.2026.136433), published online in 2026. The reference follows the journal pre-proof. Check the journal record for the final volume and year when available.
+- The figure summarizes section 3.3 and Fig. 3A. Values are endpoint biomass concentrations in mg/L. The single-dose series ends on day 8 and both pulse-fed series on day 10. Keep the visible values and CSS bar values in sync. Lipid yields refer to substrate mass, with separate comparisons for maltose (section 3.1) and starch hydrolysate (section 3.5).
 
-Empty fields display `To be added.` No unpublished result has been invented. The possible future questions in `questions` are drawn from the scope and limitations of Study 01; replace them with your actual research progression as appropriate.
-
-The carbon pathway and evidence selectors also use `research-content.js`. The broader narrative and first paper's reference are in `research.html`.
-
-## Homepage
-
-Edit `interests` in `profile.js` to change the story card. A local `.html` `href` makes a topic clickable. The first publication has also been updated from a placeholder to the real 2026 paper.
-
-## Scientific scope
-
-Study 01 uses a potato-starch model system, not mixed food waste. The page explicitly distinguishes the model from the broader research theme and describes GH15 as supported by combined evidence rather than a purified-enzyme or knockout validation.
-
-Source: Li, Z., Zhang, Q., Yu, I.K.M. (2026). Chemical Engineering Journal 528, 172420. https://doi.org/10.1016/j.cej.2025.172420
+Selected publications are maintained separately. See `PUBLICATIONS-EDITING.md` for the owner's image and highlight preferences.

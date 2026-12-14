@@ -1,4 +1,4 @@
-// Editable research-story content. Keep unreported results out of public text.
+// Archived interactive material. Edit the live chapters in research.html.
 window.RESEARCH_STORY = {
   carbonStages: [
     {label: '01 · Partial hydrolysis', title: 'Starch becomes a mixture of sugar chains.', text: 'Microwaves and an acetic acid catalyst partially break down potato starch. The mild hydrolysates contain oligosaccharides, including chains beyond the measured G2–G8 range, and little free glucose.', cue: 'Potato starch → oligosaccharide-rich hydrolysate', evidence: 'Study 01 · hydrolysate profiling, Fig. 2'},
@@ -15,14 +15,5 @@ window.RESEARCH_STORY = {
     {title: 'How mild can hydrolysis be?', body: 'More severe processing can release more glucose, but can also use more energy and form inhibitory byproducts such as HMF. The useful target is a feed the microalga can use—not necessarily the highest glucose concentration.', next: 'Possible next step: evaluate hydrolysis severity together with carbon conversion and biomass yield.'},
     {title: 'What controls carbon-use efficiency?', body: 'Growth and substrate conversion are different outcomes. The reported yields varied across hydrolysates, and defined maltose or G4 media showed a strain-specific yield pattern that deserves further investigation.', next: 'Possible next step: connect sugar composition, enzyme activity, and metabolic responses.'},
     {title: 'What changes when the process scales up?', body: 'The study’s preliminary life-cycle analysis identifies electricity as an important contributor in the hydrolysate scenario. Reactor efficiency and electricity supply therefore matter alongside biological performance.', next: 'Possible next step: assess process integration, energy demand, and environmental trade-offs at a relevant scale.'}
-  ],
-  // Fill this section when you are ready to share Study 02. No publication is implied.
-  studyTwo: {
-    status: 'Not yet published',
-    title: 'The next chapter is still being written.',
-    intro: 'This work has not yet been published. Its question, approach, findings, and connection to Study 01 will be added when available.',
-    question: '', approach: '', finding: '', nextQuestion: '',
-    doi: '',
-    note: 'No unpublished findings are disclosed here.'
-  }
+  ]
 };
